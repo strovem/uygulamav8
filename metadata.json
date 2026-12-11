@@ -1,0 +1,6 @@
+{
+  "name": "Kargo Avcısı",
+  "description": "Kargo & İade Avcısı Simülatörü: İhale paletlerini incele, nadirlik dengelerini keşfet ve tezgâh ekonomini yönet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

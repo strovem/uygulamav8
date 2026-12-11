@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Kargo Avcısı</string>
+    <string name="app_full_title">Kargo &amp; İade Avcısı</string>
+    <string name="nav_warehouse">İhale Deposu</string>
+    <string name="nav_workbench">Tezgâh</string>
+    <string name="nav_shop">Dükkân</string>
+    <string name="nav_upgrades">Yükseltmeler</string>
+    <string name="hud_cash_label">Nakit</string>
+    <string name="hud_tickets_label">Bilet</string>
+    <string name="hud_reputation_label">İtibar</string>
+    <string name="hud_day_format">Gün %d</string>
+    <string name="hud_level_format">Sev %d</string>
+    <string name="cd_warehouse_hero">Kargo ve gümrük ihale deposu</string>
+    <string name="cd_status_info">Kayıt durumu ve özet</string>
+    <string name="save_status_title">Kayıt &amp; Depo Durumu</string>
+    <string name="save_status_subtitle">Oyun verileri cihazınızda otomatik olarak saklanır.</string>
+    <string name="action_reset_save">Başlangıca Sıfırla</string>
+    <string name="action_close">Kapat</string>
+</resources>
